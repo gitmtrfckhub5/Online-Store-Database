@@ -1,0 +1,16 @@
+
+# PyCharm
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+*.tmp
+
+# PostgreSQL backup files
+*.backup
+*.dump
